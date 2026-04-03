@@ -1,21 +1,20 @@
-Hybrid Hyperparameter Optimization
-Using Evolutionary Algorithms, Surrogate Modeling & Uncertainty-Based Selection
+# Hybrid Hyperparameter Optimization Using Evolutionary Algorithms, Surrogate Modeling & Uncertainty-Based Selection
 
-Overview
+## Overview
 This project presents a hybrid hyperparameter optimization framework that combines:
 🧬 Genetic Algorithms (GA) for global search
 🤖 Surrogate Modeling (Gaussian Process Regression) for prediction
 🎯 Uncertainty-Based Selection for efficient evaluation
 The goal is to reduce computational cost while maintaining high model performance.
 
-Problem Statement
+## Problem Statement
 Hyperparameter tuning in deep learning is:
 Time-consuming
 Computationally expensive
 Inefficient with traditional methods (Grid/Random Search)
 This project solves it by introducing an intelligent hybrid optimization approach.
 
-Key Features
+## Key Features
 Hybrid optimization (GA + Surrogate Model)
 Uncertainty-driven candidate selection
 Reduced training cost
@@ -23,7 +22,7 @@ Comparable accuracy to exhaustive methods
 Modular and scalable architecture
 
 
-Project Architecture
+## Project Architecture
 Dataset → Preprocessing → Model → Evaluation
         ↓
    Genetic Algorithm
@@ -35,7 +34,7 @@ Dataset → Preprocessing → Model → Evaluation
 Selective Training → Optimization
 As shown in your report (page 5 diagram), the system integrates search, prediction, and selection into a unified pipeline
 
-Project Structure
+## Project Structure
 Hybrid_Hyperopt_Project/
 │
 ├── main.py
@@ -51,7 +50,7 @@ Hybrid_Hyperopt_Project/
 ├── README.md
 └── requirements.txt
 
- Methodology
+## Methodology
 1. Baseline: Random Search
 Generates random configurations
 Fully trains each model
@@ -78,36 +77,36 @@ Exploration (GA)
 Prediction (Surrogate)
 Efficiency (Uncertainty)
 
-Results
+## Results
  Achieves same accuracy with lower computational cost
 
-Key Observations
+## Key Observations
 GA performs better than Random Search
 Hybrid reduces training time significantly
 Maintains comparable accuracy
 Efficient exploration + exploitation balance
 
-Advantages
+## Advantages
  Reduced computational cost
  Intelligent search strategy
  Faster convergence
  Scalable to larger datasets
  Supports AutoML concepts
 
-Limitations
+## Limitations
 Limited hyperparameter space
 Few generations (demo setup)
 Single-objective optimization
 Surrogate prediction errors possible
 
-Future Scope
+## Future Scope
 Multi-objective optimization (accuracy + time)
 Real-time adaptive tuning
 Integration with MLOps pipelines
 Edge AI optimization
 Explainable hyperparameter decisions
 
-Tech Stack
+## Tech Stack
 Python
 TensorFlow / Keras
 NumPy, Pandas
@@ -115,14 +114,14 @@ Scikit-learn
 DEAP (Genetic Algorithm)
 Matplotlib
 
-Dataset
+## Dataset
 MNIST
 Fashion-MNIST
 28×28 grayscale images
 10 classes
 Standard preprocessing applied
 
-How to Run
+## How to Run
 # Clone repo
 git clone https://github.com/milinxgenix/Hyper-Optimization.git
 
@@ -136,7 +135,7 @@ pip install -r requirements.txt
 python main.py
 
 
-Conclusion
+## Conclusion
 This project demonstrates that combining:
 Evolutionary search
 Surrogate modeling
@@ -144,7 +143,7 @@ Uncertainty-based selection
  leads to efficient, scalable, and intelligent hyperparameter optimization
 
 
-Author
+## Author
 Kumar Milind Integrated M.Tech Software Engineering
 
 
